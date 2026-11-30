@@ -128,6 +128,7 @@ function flowOf(
     m: () => newMedia(context),
     e: async () => (tree ? renameFolderFlow(context) : undefined),
     v: async () => (tree ? undefined : markMedia(context)),
+    // biome-ignore lint/correctness/noComponentHookFactories: P is an action key, not a component.
     P: async () => (tree ? moveMarked(context) : undefined),
     x: () => unassign(context),
     u: () => restore(context),
