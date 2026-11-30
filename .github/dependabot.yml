@@ -20,8 +20,8 @@ updates:
       interval: "weekly"
     groups:
       bun-dependencies:
-        patterns: [ "*" ]
-        update-types: [ "minor", "patch" ]
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     ignore:
       - dependency-name: "typescript"
-        update-types: [ "version-update:semver-major" ]
+        update-types: ["version-update:semver-major"]
