@@ -44,7 +44,8 @@ history and attaches the compiled binaries to the GitHub release, so the type yo
 version bump you cause:
 
 - `fix:` patch, `feat:` minor, `feat!:` or `BREAKING CHANGE:` major.
-- `docs:`, `chore:`, `test:`, `refactor:` produce no release.
+- `chore(deps):` and `build(deps):` patch. Dependabot uses `chore(deps)` for runtime dependencies.
+- `docs:`, `chore:`, `test:`, `refactor:` produce no release. This includes `chore(deps-dev)`.
 
 Write the subject line for the changelog reader, not the diff reader.
 
